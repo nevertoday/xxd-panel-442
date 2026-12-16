@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 442｜Concentric Ring Miniature: keeps the photograph above and shrinks its subject into a small matte monochrome clay figure on a black-and-white concentric-ring plane in a light warm-grey field. Hard-edge flat colour, a mirror under the figure, rings leading inward. Colour stays achromatic, a mid-high-key ground with one low-key charcoal mass, very low chroma and strong value contrast, quiet and austere. The figure sits low on the centre axis; only the ring plane bleeds off the bottom and sides, even margins, more empty space above, nothing added. A short title runs from ultra-bold to hairline and names an object or place, over two justified label lines, any language, Chinese in simplified characters when used, no reflective musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-442 or asks for a concentric-ring clay figure from a photo.",
+  "short_description": "同心微塑：把照片主体缩成浅暖灰上的哑光小像，立在黑白同心环中央",
+  "zh-CN": {
+    "name": "同心微塑",
+    "tagline": "把照片主体缩成哑光单色小像，立在浅暖灰上的黑白同心环中央。",
+    "look": "上半留着原照片的真实摄影风貌，主体、地面和现场的光色都在，不往这里加字。下半是浅暖灰的无缝底，主体缩成哑光单色的黏土小像，地面收成透视压扁的黑白同心环，硬边平涂，脚下有镜面倒影，环线把视线收到小像脚下；底色中高调，只有炭黑压住明度，纯度极低，静谧冷峻。小像只是中轴偏下的小点，左右和下方只有环形平面出血，其余边留着匀齐页边，上方空白明显多于图形，空白里不加装饰。标题居中偏上，字重从极粗收到极细，取照片里的具体物件或地点，底下是左右撑满的展签短注，像墙签上的字，不写感悟，文字不限语种，用到中文时写简体。",
+    "traits": [
+      "哑光单色黏土小像",
+      "黑白同心环平面",
+      "浅暖灰无缝色域",
+      "脚下镜面倒影",
+      "极粗到极细的短标题"
+    ],
+    "good": [
+      "轮廓清楚、能单独立住的一件东西：一个人、一只猫、一块蛋糕、一把椅子、一朵花、一棵树、一条小船",
+      "有地面、台面或开阔地、可以收成环形平面的照片：空房间、湖面、盐滩、桌面",
+      "能用一个物件或地点当短标题的照片：白猫、帝王花、小船"
+    ],
+    "poor": [
+      "许多人、一排物件或整条街挤在一起的照片，画面只留一尊小像和一块环形地面",
+      "想保住照片的色彩、细部和整片风景的需求",
+      "想在空白处加装饰、写感悟，或把字放进上半照片的需求"
+    ]
+  },
+  "en": {
+    "name": "Concentric Ring Miniature",
+    "tagline": "Shrinks the subject of a photo into a small matte figure on a black-and-white concentric-ring plane.",
+    "look": "The upper half keeps the photograph: the subject, the ground and the light of the place stay, and no words are added there. The lower half sets a light warm-grey seamless field, shrinks the subject to a small matte monochrome clay figure, turns the ground into a perspective-flattened black-and-white concentric-ring plane, and places hard-edge flat colour with a mirror reflection under the figure so the rings pull the eye to its feet; the field is mid-to-high key, weighted by a low-key charcoal mass, with almost no chroma, quiet and austere. The figure is only a small mark low on the centre axis; only the ring plane runs off the bottom and the sides, the other edges keep even margins, the empty space above clearly outweighs the graphics, and nothing decorative is added in the blank. A short title sits high and centred, its weight shifting from ultra-bold to hairline, naming a concrete object or place in the photo, with fully justified gallery-label lines beneath like lettering on a wall label, no reflective musings, in any language, and in simplified characters when Chinese is used.",
+    "traits": [
+      "Matte monochrome clay figure",
+      "Black-and-white concentric rings",
+      "Light warm-grey seamless field",
+      "Mirror reflection under the figure",
+      "Title from ultra-bold to hairline"
+    ],
+    "good": [
+      "A single thing with a clear outline that can stand alone: a person, a cat, a slice of cake, a chair, a flower, a tree, a small boat",
+      "A photo with a floor, table or open ground that can become the ring plane: an empty room, a lake, a salt flat, a desktop",
+      "A photo that can be named by an object or a place: a white cat, a protea, a rowboat"
+    ],
+    "poor": [
+      "A crowd, a row of objects or a whole street, since the design keeps a single small figure and a ring plane",
+      "A request to keep the photo's colour, detail or the whole landscape",
+      "A request to decorate the empty space, write musings, or put words on the upper photograph"
+    ]
+  },
+  "ja": {
+    "name": "同心環の小像",
+    "tagline": "写真の主体を小さなつや消しの像に縮め、薄い暖灰の同心環の中央に立たせます。",
+    "look": "上半分は元の写真のまま、主体と地面と現場の光が残り、ここに文字は足しません。下半分は薄い暖灰の継ぎ目のない地になり、主体はつや消しの単色粘土の小像に縮み、地面は透視で平たくした白黒の同心環になり、硬い縁の平塗りと足元の鏡像がつき、環が視線を足元へ集め、地は明るめで炭のような暗い塊だけが乗り、彩度はごく低く、静かで冷ややかです。小像は中軸の低い位置にある小さな点で、左右と下へは環の面だけがはみ出し、ほかの辺は揃った余白で、上の空白は図より明らかに多く、飾りは置きません。題は上寄り中央にあり、太さが極太から極細へ移り、写真の具体的な物か場所の名を取り、その下に均等に組んだ展示ラベルの短い注が壁の札のように続き、感想は書かず、言語は自由で、中国語を使うときは簡体字です。",
+    "traits": [
+      "つや消しの単色粘土像",
+      "白黒の同心環",
+      "薄い暖灰の継ぎ目のない地",
+      "足元の鏡像",
+      "極太から極細への短い題"
+    ],
+    "good": [
+      "輪郭がはっきりして一つで立てるもの：人、猫、ケーキ、椅子、花、木、小舟",
+      "床、台、開けた地面があり、環の面にできる写真：空室、湖面、塩原、卓",
+      "物か場所の名で題が付けられる写真：白猫、プロテア、小舟"
+    ],
+    "poor": [
+      "多人数、物の列、通り全体（残るのは小像一つと環の面だけです）",
+      "写真の色、細部、風景全体を残したい場合",
+      "空白に飾りを足したい、感想を書きたい、上の写真に文字を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "동심원 소상",
+    "tagline": "사진 속 주체를 무광의 작은 상으로 줄여 옅은 따뜻한 회색 위 흑백 동심원 한가운데 세웁니다.",
+    "look": "위쪽은 원래 사진 그대로라서 주체와 바닥과 현장의 빛이 남고, 여기에는 글자를 넣지 않습니다. 아래쪽은 옅고 따뜻한 회색의 이음 없는 바탕 위에 주체를 무광 단색의 점토 소상으로 줄이고, 바닥은 원근으로 납작해진 흑백 동심원이 되며, 硬い 가장자리의 평칠과 발밑의 거울 반영이 시선을 발밑으로 모으고, 바탕은 밝고 중간 톤이며 숯처럼 어두운 덩어리만 얹혀 채도가 아주 낮고 고요하고 냉정합니다. 소상은 중심축 아래쪽의 작은 점일 뿐이고, 좌우와 아래로는 고리 평면만 밖으로 나가며, 나머지 변은 고른 여백이고, 위쪽 빈칸이 그림보다 분명히 많으며, 빈칸에는 장식을 더하지 않습니다. 제목은 위쪽 중앙에 두고 획의 굵기가 극굵음에서 극가늘기로 바뀌며, 사진 속 구체적인 물건이나 장소의 이름을 취하고, 그 아래 균등 정렬의 전시 라벨 짧은 주가 벽 라벨의 글자처럼 이어지며, 감상을 쓰지 않고, 언어는 가리지 않으며, 중국어를 쓸 때는 간체로 씁니다.",
+    "traits": [
+      "무광 단색 점토 소상",
+      "흑백 동심원 평면",
+      "옅은 따뜻한 회색의 이음 없는 바탕",
+      "발밑 거울 반영",
+      "극굵음에서 극가늘기로 가는 짧은 제목"
+    ],
+    "good": [
+      "윤곽이 분명하고 하나로 설 수 있는 것: 사람, 고양이, 케이크, 의자, 꽃, 나무, 작은 배",
+      "바닥, 탁자, 트인 땅이 있어 고리 평면이 되는 사진: 빈 방, 호수, 염전, 탁상",
+      "물건이나 장소 이름으로 제목을 달 수 있는 사진: 흰 고양이, 프로테아, 작은 배"
+    ],
+    "poor": [
+      "여러 사람, 물건의 줄, 거리 전체(남는 것은 작은 상 하나와 고리 평면입니다)",
+      "사진의 색, 세부, 풍경 전체를 남기고 싶은 경우",
+      "빈칸에 장식을 더하거나, 감상을 쓰거나, 위쪽 사진에 글자를 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "تمثال الحلقات",
+    "tagline": "يختزل العنصر في الصورة إلى تمثال صغير غير لامع فوق حلقات متراكزة بالأبيض والأسود.",
+    "look": "يبقى النصف العلوي الصورة كما هي، فيظل العنصر والأرض وضوء المكان، ومن دون كلمات تُضاف هنا. يصير النصف السفلي حقلاً رمادياً دافئاً فاتحاً بلا فواصل، ويتقلص العنصر إلى تمثال طيني صغير غير لامع أحادي اللون، وتتحول الأرض إلى مستوى من حلقات متراكزة بالأبيض والأسود مفلطح بالمنظور، مع لون مسطح حاد الحافة وانعكاس كالمرآة تحت القدمين يسحب البصر إلى أسفل التمثال، والأرض فاتحة إلى متوسطة الإضاءة تثقلها كتلة فحمية داكنة، ودرجة اللون تكاد تنعدم، في سكون وجفاء. التمثال نقطة صغيرة في أسفل المحور، ومستوى الحلقات وحده يخرج من الأسفل والجانبين، وتبقى بقية الأطراف بهوامش متساوية، والفراغ أعلاه يفوق الرسم بوضوح، ولا يُضاف زخرف في الفراغ. يقع عنوان قصير في الأعلى على المحور، وينتقل ثقل حروفه من شديد الثخن إلى شعرة، ويُؤخذ من شيء أو مكان محدد في الصورة، وتحته أسطر بطاقة عرض بمحاذاة كاملة ككتابة على بطاقة جدار، بلا تأملات، وبأي لغة، وبالصينية المبسطة حين تُستخدم الصينية.",
+    "traits": [
+      "تمثال طيني غير لامع أحادي اللون",
+      "مستوى حلقات متراكزة بالأبيض والأسود",
+      "حقل رمادي دافئ فاتح بلا فواصل",
+      "انعكاس كالمرآة تحت القدمين",
+      "عنوان قصير من شديد الثخن إلى شعرة"
+    ],
+    "good": [
+      "شيء واحد واضح المحيط يستطيع أن يقف وحده: شخص، قطة، قطعة كعك، كرسي، زهرة، شجرة، قارب صغير",
+      "صورة فيها أرض أو طاولة أو مساحة مفتوحة تصير مستوى الحلقات: غرفة فارغة، بحيرة، مسطح ملحي، سطح مكتب",
+      "صورة يُسمّيها شيء أو مكان: قطة بيضاء، زهرة البروطيا، قارب"
+    ],
+    "poor": [
+      "حشد أو صف من الأشياء أو شارع كامل، إذ لا يبقى إلا تمثال صغير ومستوى حلقات",
+      "طلب الإبقاء على لون الصورة وتفاصيلها أو على المشهد كله",
+      "طلب زخرفة الفراغ، أو كتابة تأملات، أو وضع كلمات على الصورة في الأعلى"
+    ]
+  }
+}
